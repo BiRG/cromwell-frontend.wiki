@@ -11,6 +11,7 @@ python3 -m venv venv
 
 ## Wrappers
 *This step is not necessary, but it makes things nice.*
+
 Create two files in `/usr/local/bin`, `cromwell-server` and `cromwell-frontend`, and set them to executable (`sudo chmod +x cromwell-server cromwell-frontend`).
 
 ### Cromwell server script
@@ -42,7 +43,7 @@ After=syslog.target
 
 [Service]
 SyslogIdentifier=Cromwell
-WorkingDirectory=/localhome/cromwell
+WorkingDirectory=/home/cromwell
 ExecStart=/usr/local/bin/cromwell-server
 User=darwin
 Type=simple
@@ -59,7 +60,7 @@ After=syslog.target
 
 [Service]
 SyslogIdentifier=Cromwell Frontend
-WorkingDirectory=/localhome/cromwell
+WorkingDirectory=/home/cromwell
 ExecStart=/usr/local/bin/cromwell-frontend
 User=darwin
 Type=simple
