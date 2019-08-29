@@ -1,4 +1,4 @@
-**This file is a work in progress. Please do not follow this advice**
+***This file is a work in progress. Please do not follow this advice***
 
 The example file in the repo can be used to build a docker image which runs the Cromwell frontend. It will serve over port 8080 using the uWSGI protocol. You can serve the application using a webserver running in another container. This example uses nginx in another container
 
